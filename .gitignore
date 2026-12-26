@@ -1,0 +1,22 @@
+# Python bytecode & caches
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+.env
+
+# Local Qdrant vector store & model caches
+qdrant_data/
+fastembed_cache/
+.cache/
+
+# Uploaded PDFs data
+app/data/*.pdf
+
+# Server logs, Colab checkpoints & tunnel binary
+*.log
+server.log
+.ipynb_checkpoints/
